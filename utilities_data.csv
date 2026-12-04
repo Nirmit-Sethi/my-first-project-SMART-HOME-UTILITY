@@ -1,0 +1,4 @@
+timestamp,date,month,utility,consumption,unit,cost
+18:47:22,2026-12-04,2026-12,electricity,500.0,kWh,3500.0
+18:47:22,2026-12-04,2026-12,water,4000.0,litres,40.0
+18:47:22,2026-12-04,2026-12,gas,14.0,litres,350.0

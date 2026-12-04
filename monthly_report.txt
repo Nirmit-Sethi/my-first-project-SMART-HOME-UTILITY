@@ -1,0 +1,18 @@
+================================================
+ SMART HOME UTILITY SUMMARY — 2026-12
+================================================
+Total Entries Logged : 3
+Total Monthly Cost   : ₹3890.00
+Highest Cost Utility : Electricity (₹3500.00)
+------------------------------------------------
+Breakdown by Utility:
+ * Electricity:  500.00 kWh    | ₹3500.00 | Status: OK
+ * Gas        :   14.00 litres | ₹ 350.00 | Status: OK
+ * Water      : 4000.00 litres | ₹  40.00 | Status: OK
+------------------------------------------------
+Budget Alerts:
+ None — all utilities are within budget.
+------------------------------------------------
+Efficiency Suggestions:
+ - Electricity is your highest-cost utility: shift heavy appliance/laundry cycles to off-peak hours and adjust AC/thermostat 1-2 degrees.
+================================================
